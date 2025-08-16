@@ -13,8 +13,11 @@ import urllib.parse
 from urllib.parse import urlparse
 
 class GoogleRamenShibuyaSpider(scrapy.Spider):
+    # Spiderの名前と設定
     name = 'google_ramen_shibuya'
     allowed_domains = ['www.google.com', 'google.com']
+    
+    # Google検索のキーワード\
     google_search_word = "渋谷区 ラーメン"
     
     # 取得する最大ページ数
@@ -55,7 +58,8 @@ class GoogleRamenShibuyaSpider(scrapy.Spider):
         '検索',
         '結果',
         'まとめ',
-        '求人'
+        '求人',
+        '地図'
     ]
     
     # ファイル名作成
